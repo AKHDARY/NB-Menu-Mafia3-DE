@@ -1,0 +1,7 @@
+build/
+release/
+*.log
+*.ini
+*.bak
+.vs/
+CMakeUserPresets.json
