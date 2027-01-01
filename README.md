@@ -10,7 +10,7 @@ Ships as a standalone **`version.dll`** proxy (zero external runtime dependencie
 
 ## Features
 
-- **Compact Keyboard-First UI:** Left-side vertical trainer (`NB MENU` + `by AKHDARY`), scaled for high-DPI displays (`1080p` / `1440p` / `1600p` / `4K`), with top-right `[NB]` toast notifications and automatic game control locking while open.
+- **Compact Keyboard-First UI:** Left-side vertical trainer , scaled for high-DPI displays (`1080p` / `1440p` / `1600p` / `4K`), with top-right `[NB]` toast notifications and automatic game control locking while open.
 - **Player & Money:** Add Wallet Money (`+$10k / +$100k / +$1M`), Add Safe Money (`+$100k`), `+5` Wiretap Relays, God Mode, Unlimited Ammo, No Injury, Restore Full Health, Hide Player Model, Unlock Stuck Input.
 - **Weapons & Outfits:** `37` verified weapons, Refill Max Ammo, `+2` Grenades, `+2` Molotovs, Clear Inventory, and `21` Lincoln outfits (including *Vito's Leather Jacket*, *Full Metal*, *Pinstripe Suit*, *Mr. Clay*, *Fed*, etc.).
 - **Police & Wanted:** Never Wanted, Clear Wanted Level (`F7`), Set Wanted Level (`1–5` Stars), Disable Police System, Disable Offences, Mute Police Dispatch, Lock Wanted Decay.
